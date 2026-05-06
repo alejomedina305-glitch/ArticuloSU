@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validar Contraseñas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="imagenes/logo.png" type="image/png">
+</head>
+<body>
+    <div class="cuadrado">
+    <main>
+        <a href="index.php">
+            <img src="imagenes/logo.png" class="logo">
+        </a>
+        
+        <form action="validador.php" method="post">
+            <label for="user">Usuario</label><br>
+            <input type="text" name="user"/><br><br>
+            
+            <label for="contra">Contraseña</label><br>
+            <input type="password" name="contra" minlength="8"><br><br>
+            
+            <input type="submit" name="subir">
+        </form>
+    </main>
+</div>
+</body>
+</html>

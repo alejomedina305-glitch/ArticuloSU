@@ -1,0 +1,22 @@
+body {
+    background-color: rgb(226, 179, 124);
+}
+
+.barra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: -10px;
+    background-color: #42200c;
+    color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.img {
+    padding: 10px;
+}
+.menu {
+    display: flex;
+    gap: 20px;
+}

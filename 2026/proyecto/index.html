@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="validar.php" method="post">
+        <label for="correo">Correo Electronico:</label>
+        <input type="email" name="correo" required> <br> <br>
+
+        <label for="contra">Contraseña:</label>
+        <input type="password" name="contra" required minlength="8"> <br> <br>
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" name="nombre"> <br> <br>
+
+        <label for="apellido">Apellido:</label>
+        <input type="text" name="apellido"> <br> <br>
+
+        <label for="edad">Edad:</label>
+        <input type="number" name="edad"> <br> <br>
+
+        <label for="cel">Telefono:</label>
+        <input type="number" name="cel" pattern="[0-9]{9}" minlength="9" maxlength="9" required> <br> <br>
+
+        <input type="submit" name="subir">
+    </form>
+</body>
+</html>

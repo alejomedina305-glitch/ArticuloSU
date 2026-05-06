@@ -1,0 +1,18 @@
+.subtitulos {
+    color: crimson;
+}
+
+#expl {
+    color: rgb(10, 10, 175);
+}
+
+#titulo {
+    color: darkblue;
+}
+
+body {
+    background-image: url("//condicionales/imagenes/735775.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}

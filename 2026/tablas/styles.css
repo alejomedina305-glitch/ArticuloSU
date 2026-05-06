@@ -1,0 +1,43 @@
+header {
+    background-color: #2a5b97;
+    margin: -8px -8px 8px;
+    padding: 6px;
+    color: rgb(255, 255, 255);
+    font-family: Gill Sans, Gill Sans MT, Trebuchet MS, sans-serif;
+    font-size: 15px;
+}
+
+header h1 { margin-left: 10px; }
+
+body { font-family: Arial, sans-serif; }
+
+#img1 { margin: -8px; }
+
+p strong {
+    font-size: 25px;
+    color: #1b3a61;
+}
+
+table { border-collapse: collapse; }
+
+table th {
+    background: #2a5b97;
+    border: 1px solid #2a5b97;
+    color: white;
+    text-align: left;
+    padding: 10px;
+    font-size: 14px;
+}
+
+table td {
+    padding: 12px 10px;
+    border: 1px solid #ddd;
+}
+
+button {
+    background: #2a5b97;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+}

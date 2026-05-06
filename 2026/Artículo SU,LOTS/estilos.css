@@ -1,0 +1,135 @@
+body {
+    background-image: url(imagenes/Fondo_DistorsionGalactica.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+header {
+    background-color: rgba(10, 10, 10, 0.925);
+    margin: -8px;
+    padding: 6px;
+    color: rgb(255, 255, 255);
+    font-family: Gill Sans, Gill Sans MT, Trebuchet MS, sans-serif;
+    font-size: 15px;
+}
+
+#titulo {
+    margin-top: -35px;
+    font-size: 23px;
+}
+
+main {
+    font-family: Trebuchet MS;
+    background-color: rgba(10, 10, 10, 0.904);
+    margin: 40px;
+    padding: 25px;
+    color: rgb(255, 255, 255);
+}
+
+a {
+    color: white;
+}
+
+#derecha {
+    float: right;
+    margin-left: 10px;
+}
+
+#info {
+    float: right;
+    margin-left: 10px;
+    padding: 10px;
+    border: 3px solid white;
+    color: rgb(255, 255, 255);
+    font-family: Gill Sans, Gill Sans MT, Trebuchet MS, sans-serif;
+    font-size: 15px;
+}
+
+.infol {
+    display: flex;
+    margin-bottom: 5px;
+}
+
+.infol .cosito {
+    width: 100px;
+}
+
+.infol p {
+    margin: 0;
+}
+
+#nomsection {
+    display: flex;
+    margin-left: 230px;
+    margin-top: -3px;
+    font-size: 20px;
+}
+
+#tituloinfolado {
+    text-align: center;
+}
+
+#resumenlado {
+    text-align: center;
+    font-size: 17px;
+}
+
+.textosu {
+    margin-top: -20px;
+    font-size: 16px;
+}
+
+#crystalweb {
+    text-decoration: none;
+}
+
+#margincrystalweb {
+    margin: 10px;
+    margin-right: 1050px;
+}
+
+#partedeabajo {
+    margin-top: 50px;
+}
+
+#piedeimagen {
+    text-align: right;
+    margin-right: 130px;
+    margin-top: -30px;
+}
+
+#navegacionsuperior {
+    float: right;
+    margin-right: 5px;
+    margin-top: -55px;
+}
+
+#navegacionsuperior2 {
+    float: right;
+    margin-right: 65px;
+    margin-top: -55px;
+}
+
+#navegacionsuperior3 {
+    float: right;
+    margin-right: 125px;
+    margin-top: -55px;
+}
+
+.imgalbum {
+    float: left;
+}
+
+.textoalbum {
+    margin-left: 210px;
+}
+
+#textosobremi {
+    margin-top: -30px;
+}
+
+#cosodeletranomas {
+    font-size: 15px;
+}
