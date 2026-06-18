@@ -1,0 +1,214 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+main > p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #002855;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #e0e0e0;
+    margin: 30px;
+}
+
+/* botones de arriba */
+.papaboton {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.papaboton div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 120px;
+}
+
+/* el boton seleccionado */
+.papaboton span button {
+    background-color: #0080ff;
+    color: white;
+    border: none;
+    width: 80px;
+    height: 80px;
+    border-radius: 16px;
+    cursor: pointer;
+    font-size: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.papaboton span button:hover {
+    background-color: #0066cc;
+}
+
+/* los botones no seleccionados */
+.papaboton button {
+    background-color: #ffffff;
+    color: #0080ff;
+    border: none;
+    width: 80px;
+    height: 80px;
+    border-radius: 16px;
+    cursor: pointer;
+    font-size: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.papaboton button:hover {
+    background-color: #e9e9e9;
+}
+
+.papaboton p {
+    font-size: 15px;
+    font-weight: 600;
+    color: #555;
+    margin-top: 12px;
+    text-align: center;
+}
+
+/* planes */
+.paplanes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+/* recuadro de los planes */
+.tarjeta-plan {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    width: 330px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* cosito amarillo "con limite */
+.etiqueta-limite {
+    background-color: #f1b80f;
+    color: #002855;
+    font-size: 12px;
+    padding: 5px 22px;
+    border-radius: 4px;
+    position: relative;
+    top: -24px;
+}
+
+/* titulo de los planes */
+.titulo-plan {
+    color: #002855;
+    font-size: 24px;
+    font-weight: 800;
+    text-align: center;
+    margin: 10px;
+    line-height: 1.25;
+}
+
+.titulo-plan2 {
+    color: #002855;
+    font-size: 40px;
+    font-weight: 770;
+    text-align: center;
+    margin: 10px;
+    line-height: 1.25;
+}
+
+/* precio */
+.precio-contenedor {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    color: #002855;
+    margin: 15px 0 25px 0;
+}
+
+.signo-peso {
+    font-size: 22px;
+    font-weight: 700;
+    position: relative;
+    top: -3px;
+    margin-right: 2px;
+}
+
+.monto {
+    font-size: 48px;
+    font-weight: 800;
+}
+
+.mes {
+    font-size: 15px;
+    font-weight: 600;
+    color: #4a5568;
+    margin-left: 2px;
+}
+
+/* botón "elegir plan" */
+.btn-elegir {
+    background-color: #0080ff;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.btn-elegir:hover {
+    background-color: #0066cc;
+}
+
+/* lista beneficios */
+.lista-beneficios {
+    padding: 0;
+    margin: 0 0 25px 0;
+}
+
+.lista-beneficios li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.lista-beneficios p {
+    margin: 0;
+    font-size: 14px;
+    color: #2d3748;
+    line-height: 1.35;
+}
+
+/* iconos de la lista */
+.icon-beneficio {
+    font-size: 26px;
+    color: #4a5568;
+    width: 32px;
+    text-align: center;
+}

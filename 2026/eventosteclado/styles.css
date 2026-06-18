@@ -1,0 +1,14 @@
+.status {
+    width: 90vw;
+    min-height: 300px;
+    background: #ccc;
+    padding: 0.5rem;
+    border: 1px solid #777;
+    font-size: 1.5rem;
+    overflow-y: scroll;
+}
+
+.status code {
+    font-weight: 800;
+    color: #c11;
+}

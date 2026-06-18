@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1E1E1E;
+    color: white;
+}
+
+header {
+    text-align:center;
+}
+
+.galeria {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.foto {
+    width:300px;
+    border:1px solid #ccc;
+    padding:10px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.foto img {
+    width:100%;
+    height:auto;
+}
+
+a {
+    text-align: center;
+    display: block;
+    text-decoration: none;
+    color: white;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 16px;
+    margin: auto;
+    width: fit-content;
+}
+
+input[type="submit"] {
+    background-color: #ffffff;
+    color: black;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    justify-content: center;
+    display: flex;
+    margin: auto;
+}

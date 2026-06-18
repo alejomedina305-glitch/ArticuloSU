@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8" />
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>Adivina la Canción</title>
+
+    <!-- FUENTE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+    <!-- ICONOS -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="background-gradient"></div>
+
+
+    <!-- APP -->
+    <main class="app">
+
+        <!-- =========================
+             HEADER
+        ========================== -->
+
+        <header class="topbar">
+
+            <div class="logo-container">
+
+                <div class="logo-icon">
+
+                    <i class="fa-solid fa-music"></i>
+
+                </div>
+
+                <div>
+
+                    <h1>
+                        Adivina la Canción
+                    </h1>
+
+                    <p>
+                        Escuchá. Adiviná. Ganá.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <button class="theme-button">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+        </header>
+
+
+        <!-- =========================
+             HOME
+        ========================== -->
+
+        <section class="home-screen glass-card">
+
+            <!-- LEFT -->
+            <div class="home-left">
+
+                <span class="badge">
+
+                    NUEVO
+
+                </span>
+
+                <h2>
+
+                    ¿Cuánto necesitás escuchar
+                    para reconocer una canción?
+
+                </h2>
+
+                <p class="home-description">
+
+                    Escuchá fragmentos cada vez
+                    más largos e intentá adivinar
+                    la canción antes que se acabe
+                    el tiempo.
+
+                </p>
+
+                <div class="home-buttons">
+
+                    <button
+                        class="primary-button"
+                        id="playButton"
+                    >
+
+                        <i class="fa-solid fa-play"></i>
+
+                        Jugar ahora
+
+                    </button>
+
+                    <button class="secondary-button">
+
+                        <i class="fa-solid fa-ranking-star"></i>
+
+                        Ranking
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT -->
+            <div class="home-right">
+
+                <div class="mock-player">
+
+                    <div class="mock-cover"></div>
+
+                    <div class="mock-info">
+
+                        <div class="mock-title"></div>
+
+                        <div class="mock-artist"></div>
+
+                    </div>
+
+                    <div class="mock-wave">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             MODES
+        ========================== -->
+
+        <section class="modes-section">
+
+            <h3>
+
+                Elegí un modo
+
+            </h3>
+
+            <div class="modes-grid">
+
+                <!-- ARTISTA -->
+                <article class="mode-card glass-card">
+
+                    <div class="mode-icon">
+
+                        <i class="fa-solid fa-microphone"></i>
+
+                    </div>
+
+                    <h4>
+
+                        Por artista
+
+                    </h4>
+
+                    <p>
+
+                        Elegí un artista y
+                        adiviná canciones sólo
+                        de él.
+
+                    </p>
+
+                    <div class="mode-input-container">
+
+                        <input
+                            type="text"
+                            placeholder="Ej: The Weeknd"
+                            id="artistInput"
+                        >
+
+                        <button class="mode-button">
+
+                            Empezar
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PLAYLIST -->
+                <article class="mode-card glass-card">
+
+                    <div class="mode-icon">
+
+                        <i class="fa-solid fa-list"></i>
+
+                    </div>
+
+                    <h4>
+
+                        Por playlist o álbum
+
+                    </h4>
+
+                    <p>
+
+                        Pegá un link de Spotify
+                        y jugá con esas canciones.
+
+                    </p>
+
+                    <div class="mode-input-container">
+
+                        <input
+                            type="text"
+                            placeholder="Pegá un link de Spotify"
+                            id="playlistInput"
+                        >
+
+                        <button class="mode-button">
+
+                            Cargar
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- GENERO -->
+                <article class="mode-card glass-card">
+
+                    <div class="mode-icon">
+
+                        <i class="fa-solid fa-headphones"></i>
+
+                    </div>
+
+                    <h4>
+
+                        Por género
+
+                    </h4>
+
+                    <p>
+
+                        Pop, rock, indie,
+                        rap, jazz y más.
+
+                    </p>
+
+                    <div class="genre-buttons">
+
+                        <button class="genre-button">
+                            Pop
+                        </button>
+
+                        <button class="genre-button">
+                            Rock
+                        </button>
+
+                        <button class="genre-button">
+                            R&B
+                        </button>
+
+                        <button class="genre-button">
+                            Indie
+                        </button>
+
+                        <button class="genre-button">
+                            Rap
+                        </button>
+
+                        <button class="genre-button">
+                            Reggaetón
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             GAME
+        ========================== -->
+
+        <section class="game-screen hidden">
+
+            <div class="game-layout">
+
+                <!-- COVER -->
+                <div class="cover-section">
+
+                    <img
+                        id="songCover"
+                        src="https://placehold.co/500x500"
+                        alt="Cover"
+                    >
+
+                </div>
+
+
+                <!-- INFO -->
+                <div class="game-info">
+
+                    <!-- TOP -->
+                    <div class="top-bar">
+
+                        <div>
+
+                            <p class="round-text">
+
+                                Adiviná la canción
+
+                            </p>
+
+                            <h1>
+
+                                Escuchá el fragmento
+
+                            </h1>
+
+                        </div>
+
+                        <div class="stats">
+
+                            <span>
+
+                                Puntos:
+                                <strong id="scoreValue">
+                                    0
+                                </strong>
+
+                            </span>
+
+                            <span>
+
+                                Vidas:
+                                <strong id="livesValue">
+                                    3
+                                </strong>
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PLAYER -->
+                    <div class="player-card">
+
+                        <button id="snippetButton">
+
+                            <i class="fa-solid fa-play"></i>
+
+                        </button>
+
+                        <div class="snippet-info">
+
+                            <span>
+
+                                Escuchando
+
+                            </span>
+
+                            <strong id="currentSnippet">
+
+                                0.1 segundos
+
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- INPUT -->
+                    <input
+                        type="text"
+                        id="guessInput"
+                        placeholder="Escribí el nombre de la canción..."
+                    >
+
+
+                    <!-- BUTTONS -->
+                    <div class="game-buttons">
+
+                        <button id="moreTimeButton">
+
+                            <i class="fa-solid fa-clock"></i>
+
+                            Escuchar más
+
+                        </button>
+
+                        <button id="skipButton">
+
+                            <i class="fa-solid fa-forward"></i>
+
+                            Skip
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         TOAST
+    ========================== -->
+
+    <div
+        class="toast hidden"
+        id="toast"
+    >
+
+        <span id="toastText">
+
+            Correcto
+
+        </span>
+
+    </div>
+
+
+    <!-- AUDIO -->
+    <audio id="audioPlayer"></audio>
+
+
+    <!-- JS -->
+    <script
+        type="module"
+        src="js/app.js"
+    ></script>
+
+</body>
+</html>
